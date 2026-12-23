@@ -1,0 +1,500 @@
+{
+  "source_hashes": {
+    "Fig6_full.png": {
+      "sha256": "c5932c4476fcdb94e09355d62cd00691ecce66e0bae7d4ebf4237ae1e4cd7e1a",
+      "matches_manifest": true
+    },
+    "Fig5_full.png": {
+      "sha256": "f7be8f83a44a75dfef4fa9b2159d7fde9c4126bb87f3680f4e9b3c27d519ab10",
+      "matches_manifest": true
+    },
+    "Fig6_PMC_lowres.jpg": {
+      "sha256": "132958dd5f492f8368c5bee84322859fb867be3341f0c63e2fbfafa20bb012b2",
+      "matches_manifest": true
+    }
+  },
+  "opencv_version": "5.1.0",
+  "fig6_flagged_pairs": {
+    "6A_OCUG1_45uM_XAV939 vs 6B_OCUG1_50uM_LF3": {
+      "stain_channel_interior_ncc": 0.7831,
+      "highpass_gray_interior_ncc": 0.5431,
+      "raw_gray_interior_ncc": 0.2128,
+      "interior_pixels": 35452,
+      "sift_inliers": 188,
+      "sift_good_matches": 203,
+      "inlier_fraction": 0.9261,
+      "rotation_deg": -88.35,
+      "scale": 0.9644,
+      "panel_boxes_xy_size": {
+        "6A_OCUG1_45uM_XAV939": [
+          626,
+          155,
+          268
+        ],
+        "6B_OCUG1_50uM_LF3": [
+          646,
+          1119,
+          250
+        ]
+      }
+    },
+    "6A_OCUG1_Control vs 6B_OCUG1_Control": {
+      "stain_channel_interior_ncc": 0.8668,
+      "highpass_gray_interior_ncc": 0.7892,
+      "raw_gray_interior_ncc": 0.4114,
+      "interior_pixels": 42584,
+      "sift_inliers": 284,
+      "sift_good_matches": 289,
+      "inlier_fraction": 0.9827,
+      "rotation_deg": -90.24,
+      "scale": 1.0268,
+      "panel_boxes_xy_size": {
+        "6A_OCUG1_Control": [
+          33,
+          157,
+          266
+        ],
+        "6B_OCUG1_Control": [
+          51,
+          1107,
+          274
+        ]
+      }
+    }
+  },
+  "fig6_all_pairs": [
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6A_OCUG1_35uM_XAV939",
+      "inliers": 2,
+      "good_matches": 5
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6A_OCUG1_45uM_XAV939",
+      "inliers": 2,
+      "good_matches": 8
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6A_NOZ_Control",
+      "inliers": 0,
+      "good_matches": 3
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6A_NOZ_35uM_XAV939",
+      "inliers": 2,
+      "good_matches": 8
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6A_NOZ_45uM_XAV939",
+      "inliers": 3,
+      "good_matches": 11
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6B_OCUG1_Control",
+      "inliers": 284,
+      "good_matches": 289
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6B_OCUG1_40uM_LF3",
+      "inliers": 3,
+      "good_matches": 14
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6B_OCUG1_50uM_LF3",
+      "inliers": 3,
+      "good_matches": 12
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6B_NOZ_Control",
+      "inliers": 2,
+      "good_matches": 5
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 3,
+      "good_matches": 7
+    },
+    {
+      "panel_1": "6A_OCUG1_Control",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 5,
+      "good_matches": 10
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6A_OCUG1_45uM_XAV939",
+      "inliers": 2,
+      "good_matches": 7
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6A_NOZ_Control",
+      "inliers": 2,
+      "good_matches": 6
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6A_NOZ_35uM_XAV939",
+      "inliers": 3,
+      "good_matches": 10
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6A_NOZ_45uM_XAV939",
+      "inliers": 7,
+      "good_matches": 13
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6B_OCUG1_Control",
+      "inliers": 3,
+      "good_matches": 7
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6B_OCUG1_40uM_LF3",
+      "inliers": 4,
+      "good_matches": 8
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6B_OCUG1_50uM_LF3",
+      "inliers": 2,
+      "good_matches": 6
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6B_NOZ_Control",
+      "inliers": 3,
+      "good_matches": 10
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 3,
+      "good_matches": 12
+    },
+    {
+      "panel_1": "6A_OCUG1_35uM_XAV939",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 2,
+      "good_matches": 7
+    },
+    {
+      "panel_1": "6A_OCUG1_45uM_XAV939",
+      "panel_2": "6A_NOZ_Control",
+      "inliers": 5,
+      "good_matches": 13
+    },
+    {
+      "panel_1": "6A_OCUG1_45uM_XAV939",
+      "panel_2": "6A_NOZ_35uM_XAV939",
+      "inliers": 5,
+      "good_matches": 13
+    },
+    {
+      "panel_1": "6A_OCUG1_45uM_XAV939",
+      "panel_2": "6A_NOZ_45uM_XAV939",
+      "inliers": 0,
+      "good_matches": 3
+    },
+    {
+      "panel_1": "6A_OCUG1_45uM_XAV939",
+      "panel_2": "6B_OCUG1_Control",
+      "inliers": 6,
+      "good_matches": 15
+    },
+    {
+      "panel_1": "6A_OCUG1_45uM_XAV939",
+      "panel_2": "6B_OCUG1_40uM_LF3",
+      "inliers": 6,
+      "good_matches": 12
+    },
+    {
+      "panel_1": "6A_OCUG1_45uM_XAV939",
+      "panel_2": "6B_OCUG1_50uM_LF3",
+      "inliers": 188,
+      "good_matches": 203
+    },
+    {
+      "panel_1": "6A_OCUG1_45uM_XAV939",
+      "panel_2": "6B_NOZ_Control",
+      "inliers": 4,
+      "good_matches": 10
+    },
+    {
+      "panel_1": "6A_OCUG1_45uM_XAV939",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 4,
+      "good_matches": 9
+    },
+    {
+      "panel_1": "6A_OCUG1_45uM_XAV939",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 2,
+      "good_matches": 5
+    },
+    {
+      "panel_1": "6A_NOZ_Control",
+      "panel_2": "6A_NOZ_35uM_XAV939",
+      "inliers": 2,
+      "good_matches": 7
+    },
+    {
+      "panel_1": "6A_NOZ_Control",
+      "panel_2": "6A_NOZ_45uM_XAV939",
+      "inliers": 3,
+      "good_matches": 13
+    },
+    {
+      "panel_1": "6A_NOZ_Control",
+      "panel_2": "6B_OCUG1_Control",
+      "inliers": 2,
+      "good_matches": 5
+    },
+    {
+      "panel_1": "6A_NOZ_Control",
+      "panel_2": "6B_OCUG1_40uM_LF3",
+      "inliers": 2,
+      "good_matches": 6
+    },
+    {
+      "panel_1": "6A_NOZ_Control",
+      "panel_2": "6B_OCUG1_50uM_LF3",
+      "inliers": 2,
+      "good_matches": 8
+    },
+    {
+      "panel_1": "6A_NOZ_Control",
+      "panel_2": "6B_NOZ_Control",
+      "inliers": 3,
+      "good_matches": 9
+    },
+    {
+      "panel_1": "6A_NOZ_Control",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 2,
+      "good_matches": 7
+    },
+    {
+      "panel_1": "6A_NOZ_Control",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 4,
+      "good_matches": 9
+    },
+    {
+      "panel_1": "6A_NOZ_35uM_XAV939",
+      "panel_2": "6A_NOZ_45uM_XAV939",
+      "inliers": 3,
+      "good_matches": 11
+    },
+    {
+      "panel_1": "6A_NOZ_35uM_XAV939",
+      "panel_2": "6B_OCUG1_Control",
+      "inliers": 2,
+      "good_matches": 8
+    },
+    {
+      "panel_1": "6A_NOZ_35uM_XAV939",
+      "panel_2": "6B_OCUG1_40uM_LF3",
+      "inliers": 2,
+      "good_matches": 9
+    },
+    {
+      "panel_1": "6A_NOZ_35uM_XAV939",
+      "panel_2": "6B_OCUG1_50uM_LF3",
+      "inliers": 3,
+      "good_matches": 12
+    },
+    {
+      "panel_1": "6A_NOZ_35uM_XAV939",
+      "panel_2": "6B_NOZ_Control",
+      "inliers": 4,
+      "good_matches": 12
+    },
+    {
+      "panel_1": "6A_NOZ_35uM_XAV939",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 4,
+      "good_matches": 11
+    },
+    {
+      "panel_1": "6A_NOZ_35uM_XAV939",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 2,
+      "good_matches": 10
+    },
+    {
+      "panel_1": "6A_NOZ_45uM_XAV939",
+      "panel_2": "6B_OCUG1_Control",
+      "inliers": 2,
+      "good_matches": 5
+    },
+    {
+      "panel_1": "6A_NOZ_45uM_XAV939",
+      "panel_2": "6B_OCUG1_40uM_LF3",
+      "inliers": 2,
+      "good_matches": 6
+    },
+    {
+      "panel_1": "6A_NOZ_45uM_XAV939",
+      "panel_2": "6B_OCUG1_50uM_LF3",
+      "inliers": 2,
+      "good_matches": 8
+    },
+    {
+      "panel_1": "6A_NOZ_45uM_XAV939",
+      "panel_2": "6B_NOZ_Control",
+      "inliers": 3,
+      "good_matches": 9
+    },
+    {
+      "panel_1": "6A_NOZ_45uM_XAV939",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 2,
+      "good_matches": 5
+    },
+    {
+      "panel_1": "6A_NOZ_45uM_XAV939",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 3,
+      "good_matches": 5
+    },
+    {
+      "panel_1": "6B_OCUG1_Control",
+      "panel_2": "6B_OCUG1_40uM_LF3",
+      "inliers": 2,
+      "good_matches": 10
+    },
+    {
+      "panel_1": "6B_OCUG1_Control",
+      "panel_2": "6B_OCUG1_50uM_LF3",
+      "inliers": 5,
+      "good_matches": 12
+    },
+    {
+      "panel_1": "6B_OCUG1_Control",
+      "panel_2": "6B_NOZ_Control",
+      "inliers": 3,
+      "good_matches": 7
+    },
+    {
+      "panel_1": "6B_OCUG1_Control",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 2,
+      "good_matches": 7
+    },
+    {
+      "panel_1": "6B_OCUG1_Control",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 11,
+      "good_matches": 19
+    },
+    {
+      "panel_1": "6B_OCUG1_40uM_LF3",
+      "panel_2": "6B_OCUG1_50uM_LF3",
+      "inliers": 0,
+      "good_matches": 1
+    },
+    {
+      "panel_1": "6B_OCUG1_40uM_LF3",
+      "panel_2": "6B_NOZ_Control",
+      "inliers": 2,
+      "good_matches": 5
+    },
+    {
+      "panel_1": "6B_OCUG1_40uM_LF3",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 2,
+      "good_matches": 7
+    },
+    {
+      "panel_1": "6B_OCUG1_40uM_LF3",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 2,
+      "good_matches": 9
+    },
+    {
+      "panel_1": "6B_OCUG1_50uM_LF3",
+      "panel_2": "6B_NOZ_Control",
+      "inliers": 3,
+      "good_matches": 6
+    },
+    {
+      "panel_1": "6B_OCUG1_50uM_LF3",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 2,
+      "good_matches": 5
+    },
+    {
+      "panel_1": "6B_OCUG1_50uM_LF3",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 3,
+      "good_matches": 12
+    },
+    {
+      "panel_1": "6B_NOZ_Control",
+      "panel_2": "6B_NOZ_20uM_LF3",
+      "inliers": 4,
+      "good_matches": 13
+    },
+    {
+      "panel_1": "6B_NOZ_Control",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 5,
+      "good_matches": 24
+    },
+    {
+      "panel_1": "6B_NOZ_20uM_LF3",
+      "panel_2": "6B_NOZ_30uM_LF3",
+      "inliers": 4,
+      "good_matches": 7
+    }
+  ],
+  "fig6_max_inliers_other_pairs": 11,
+  "fig5_controls": {
+    "OCUG-1": {
+      "ecc_correlation": 0.9903,
+      "interior_ncc_after_alignment": 0.9877,
+      "interior_mean_abs_diff_0_255": 2.88,
+      "affine_A_to_B": [
+        [
+          0.9805999994277954,
+          0.00019999999494757503,
+          -0.08900000154972076
+        ],
+        [
+          -0.002899999963119626,
+          0.9890999794006348,
+          1.2548999786376953
+        ]
+      ]
+    },
+    "NOZ": {
+      "ecc_correlation": 0.9492,
+      "interior_ncc_after_alignment": 0.9693,
+      "interior_mean_abs_diff_0_255": 3.37,
+      "affine_A_to_B": [
+        [
+          0.9876000285148621,
+          0.0005000000237487257,
+          -0.08619999885559082
+        ],
+        [
+          0.0017000000225380063,
+          0.9840999841690063,
+          -0.3720000088214874
+        ]
+      ]
+    }
+  }
+}
